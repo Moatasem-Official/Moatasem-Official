@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Production Mobile Architecture Flow">
+  <defs>
+    <clipPath id="af-card-clip">
+      <rect x="12" y="12" width="1176" height="186" rx="16"/>
+    </clipPath>
+
+    <pattern id="af-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#30363D" fill-opacity="0.65"/>
+    </pattern>
+
+    <!-- Connector flow gradient -->
+    <linearGradient id="af-flow-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+
+    <linearGradient id="af-flow-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+
+    <linearGradient id="af-flow-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <!-- Glow filter for moving energy particles -->
+    <filter id="af-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .af-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .af-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <!-- GitHub Dark Canvas -->
+  <rect width="1200" height="210" fill="#0D1117"/>
+
+  <!-- Card Base -->
+  <rect x="12" y="12" width="1176" height="186" rx="16" fill="#161B22"/>
+
+  <g clip-path="url(#af-card-clip)">
+    <rect x="12" y="12" width="1176" height="186" fill="url(#af-grid)"/>
+  </g>
+
+  <rect x="12" y="12" width="1176" height="186" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Header Strip -->
+  <circle cx="42" cy="36" r="3.5" fill="#14B8A6">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="40" class="af-mono" font-size="11" font-weight="700" letter-spacing="1.1" fill="#38BDF8">PRODUCTION MOBILE ENGINEERING PIPELINE</text>
+  <text x="1164" y="40" text-anchor="end" class="af-mono" font-size="10.5" fill="#64748B">FEATURE-FIRST CLEAN ARCHITECTURE  ·  ZERO-DOWNTIME OTA</text>
+
+  <!-- ================= CONNECTORS WITH FLOWING ENERGY ================= -->
+
+  <!-- Connector 1 (x: 276 -> 332, y: 118) -->
+  <g>
+    <line x1="276" y1="118" x2="330" y2="118" stroke="#30363D" stroke-width="2"/>
+    <line x1="276" y1="118" x2="326" y2="118" stroke="url(#af-flow-1)" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="325,113.5 332,118 325,122.5" fill="#14B8A6"/>
+    <circle r="3.5" fill="#38BDF8" opacity="0" filter="url(#af-glow)">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.4s" begin="0s" repeatCount="indefinite"/>
+      <animateMotion path="M 276 118 L 328 118" dur="1.4s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Connector 2 (x: 572 -> 628, y: 118) -->
+  <g>
+    <line x1="572" y1="118" x2="626" y2="118" stroke="#30363D" stroke-width="2"/>
+    <line x1="572" y1="118" x2="622" y2="118" stroke="url(#af-flow-2)" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="621,113.5 628,118 621,122.5" fill="#22C55E"/>
+    <circle r="3.5" fill="#14B8A6" opacity="0" filter="url(#af-glow)">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.4s" begin="0.45s" repeatCount="indefinite"/>
+      <animateMotion path="M 572 118 L 624 118" dur="1.4s" begin="0.45s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Connector 3 (x: 868 -> 924, y: 118) -->
+  <g>
+    <line x1="868" y1="118" x2="922" y2="118" stroke="#30363D" stroke-width="2"/>
+    <line x1="868" y1="118" x2="918" y2="118" stroke="url(#af-flow-3)" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="917,113.5 924,118 917,122.5" fill="#A855F7"/>
+    <circle r="3.5" fill="#22C55E" opacity="0" filter="url(#af-glow)">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.4s" begin="0.9s" repeatCount="indefinite"/>
+      <animateMotion path="M 868 118 L 920 118" dur="1.4s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- ================= NODE 1: Presentation ================= -->
+  <g>
+    <rect x="36" y="60" width="240" height="118" rx="12" fill="#0D1117" fill-opacity="0.9" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.45"/>
+    <rect x="52" y="60" width="56" height="2.5" rx="1.25" fill="#38BDF8"/>
+    <text x="52" y="83" class="af-mono" font-size="10" font-weight="700" fill="#38BDF8">01 · LAYER</text>
+    <circle cx="256" cy="79" r="3" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="52" y="110" class="af-sans" font-size="17" font-weight="700" fill="#F8FAFC">Presentation</text>
+    <text x="52" y="134" class="af-mono" font-size="11.5" fill="#94A3B8">BLoC / Cubit · RTL/LTR</text>
+
+    <rect x="52" y="148" width="144" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+    <text x="61" y="161" class="af-mono" font-size="9.5" fill="#7DD3FC">Predictable UI State</text>
+  </g>
+
+  <!-- ================= NODE 2: Domain ================= -->
+  <g>
+    <rect x="332" y="60" width="240" height="118" rx="12" fill="#0D1117" fill-opacity="0.9" stroke="#14B8A6" stroke-width="1.1" stroke-opacity="0.45"/>
+    <rect x="348" y="60" width="56" height="2.5" rx="1.25" fill="#14B8A6"/>
+    <text x="348" y="83" class="af-mono" font-size="10" font-weight="700" fill="#14B8A6">02 · CORE</text>
+    <circle cx="552" cy="79" r="3" fill="#14B8A6">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="348" y="110" class="af-sans" font-size="17" font-weight="700" fill="#F8FAFC">Domain</text>
+    <text x="348" y="134" class="af-mono" font-size="11.5" fill="#94A3B8">UseCases · Either · SOLID</text>
+
+    <rect x="348" y="148" width="150" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+    <text x="357" y="161" class="af-mono" font-size="9.5" fill="#5EEAD4">Pure Business Contracts</text>
+  </g>
+
+  <!-- ================= NODE 3: Data & Real-Time ================= -->
+  <g>
+    <rect x="628" y="60" width="240" height="118" rx="12" fill="#0D1117" fill-opacity="0.9" stroke="#22C55E" stroke-width="1.1" stroke-opacity="0.45"/>
+    <rect x="644" y="60" width="56" height="2.5" rx="1.25" fill="#22C55E"/>
+    <text x="644" y="83" class="af-mono" font-size="10" font-weight="700" fill="#22C55E">03 · SYNC</text>
+    <circle cx="848" cy="79" r="3" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="644" y="110" class="af-sans" font-size="17" font-weight="700" fill="#F8FAFC">Data &amp; Real-Time</text>
+    <text x="644" y="133" class="af-mono" font-size="11" fill="#94A3B8">Dio · GraphQL</text>
+    <text x="644" y="149" class="af-mono" font-size="11" fill="#94A3B8">WebSockets · Hive</text>
+
+    <text x="644" y="166" class="af-mono" font-size="9.5" fill="#4ADE80">Cache + Live Telemetry</text>
+  </g>
+
+  <!-- ================= NODE 4: Release & Ops ================= -->
+  <g>
+    <rect x="924" y="60" width="240" height="118" rx="12" fill="#0D1117" fill-opacity="0.9" stroke="#A855F7" stroke-width="1.1" stroke-opacity="0.45"/>
+    <rect x="940" y="60" width="56" height="2.5" rx="1.25" fill="#A855F7"/>
+    <text x="940" y="83" class="af-mono" font-size="10" font-weight="700" fill="#C084FC">04 · DELIVERY</text>
+    <circle cx="1144" cy="79" r="3" fill="#A855F7">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="940" y="110" class="af-sans" font-size="17" font-weight="700" fill="#F8FAFC">Release &amp; Ops</text>
+    <text x="940" y="133" class="af-mono" font-size="11" fill="#94A3B8">Shorebird OTA · Sentry</text>
+    <text x="940" y="149" class="af-mono" font-size="11" fill="#94A3B8">CI/CD · Stores</text>
+
+    <text x="940" y="166" class="af-mono" font-size="9.5" fill="#D8B4FE">App Store &amp; Google Play</text>
+  </g>
+</svg>

@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Shipped Impact and Engineering Highlights">
+  <defs>
+    <!-- Card Clips for Top Accent Bars -->
+    <clipPath id="si-clip-1"><rect x="12" y="12" width="282" height="156" rx="14"/></clipPath>
+    <clipPath id="si-clip-2"><rect x="310" y="12" width="282" height="156" rx="14"/></clipPath>
+    <clipPath id="si-clip-3"><rect x="608" y="12" width="282" height="156" rx="14"/></clipPath>
+    <clipPath id="si-clip-4"><rect x="906" y="12" width="282" height="156" rx="14"/></clipPath>
+
+    <!-- Accent Bar Gradients -->
+    <linearGradient id="si-bar-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16A34A"/>
+      <stop offset="50%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+
+    <linearGradient id="si-bar-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+
+    <linearGradient id="si-bar-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+
+    <linearGradient id="si-bar-4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+
+    <!-- Animated Shimmer Highlight -->
+    <linearGradient id="si-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="si-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .si-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .si-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <!-- GitHub Dark Canvas -->
+  <rect width="1200" height="180" fill="#0D1117"/>
+
+  <!-- ================= CARD 1: 2,424+ Contributions ================= -->
+  <g>
+    <rect x="12" y="12" width="282" height="156" rx="14" fill="#161B22"/>
+    <g clip-path="url(#si-clip-1)">
+      <rect x="12" y="12" width="282" height="3" fill="url(#si-bar-1)"/>
+      <rect x="-90" y="12" width="90" height="3" fill="url(#si-shimmer)">
+        <animate attributeName="x" values="-90;320" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="12" y="12" width="282" height="156" rx="14" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+    <text x="32" y="42" class="si-mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#64748B">GITHUB ACTIVITY</text>
+    <text x="32" y="82" class="si-sans" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#F8FAFC">2,424+</text>
+    <text x="32" y="106" class="si-sans" font-size="12.5" font-weight="500" fill="#94A3B8">Contributions (Last 12 Months)</text>
+
+    <!-- Animated Green Commit Bar Chart -->
+    <g>
+      <rect x="32" y="138" width="14" height="14" rx="3" fill="#15803D">
+        <animate attributeName="height" values="14;20;14" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="138;132;138" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="52" y="130" width="14" height="22" rx="3" fill="#16A34A">
+        <animate attributeName="height" values="22;15;22" dur="2.6s" begin="0.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="130;137;130" dur="2.6s" begin="0.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="72" y="135" width="14" height="17" rx="3" fill="#22C55E">
+        <animate attributeName="height" values="17;26;17" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="135;126;135" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="92" y="126" width="14" height="26" rx="3" fill="#4ADE80">
+        <animate attributeName="height" values="26;18;26" dur="2.8s" begin="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="126;134;126" dur="2.8s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="112" y="133" width="14" height="19" rx="3" fill="#16A34A">
+        <animate attributeName="height" values="19;27;19" dur="2.5s" begin="0.3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="133;125;133" dur="2.5s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="132" y="124" width="14" height="28" rx="3" fill="#22C55E">
+        <animate attributeName="height" values="28;20;28" dur="2.3s" begin="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="124;132;124" dur="2.3s" begin="0.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="152" y="129" width="14" height="23" rx="3" fill="#4ADE80">
+        <animate attributeName="height" values="23;30;23" dur="2.7s" begin="0.1s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="129;122;129" dur="2.7s" begin="0.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="172" y="122" width="14" height="30" rx="3" fill="#22C55E">
+        <animate attributeName="height" values="30;21;30" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="122;131;122" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="192" y="127" width="14" height="25" rx="3" fill="#4ADE80">
+        <animate attributeName="height" values="25;32;25" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="127;120;127" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="212" y="120" width="14" height="32" rx="3" fill="#22C55E">
+        <animate attributeName="height" values="32;24;32" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="120;128;120" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="232" y="125" width="14" height="27" rx="3" fill="#14B8A6">
+        <animate attributeName="height" values="27;33;27" dur="2.1s" begin="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="125;119;125" dur="2.1s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="252" y="119" width="14" height="33" rx="3" fill="#4ADE80">
+        <animate attributeName="height" values="33;26;33" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="119;126;119" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- ================= CARD 2: 4 Live Apps ================= -->
+  <g>
+    <rect x="310" y="12" width="282" height="156" rx="14" fill="#161B22"/>
+    <g clip-path="url(#si-clip-2)">
+      <rect x="310" y="12" width="282" height="3" fill="url(#si-bar-2)"/>
+      <rect x="210" y="12" width="90" height="3" fill="url(#si-shimmer)">
+        <animate attributeName="x" values="210;620" dur="4.2s" begin="0.7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="310" y="12" width="282" height="156" rx="14" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+    <text x="330" y="42" class="si-mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#64748B">SHIPPED TO STORES</text>
+
+    <!-- Pulsing Live Indicator -->
+    <g>
+      <rect x="518" y="28" width="54" height="20" rx="10" fill="#0D1117" stroke="#22C55E" stroke-width="0.9" stroke-opacity="0.45"/>
+      <circle cx="531" cy="38" r="3.2" fill="none" stroke="#22C55E" stroke-width="1.3">
+        <animate attributeName="r" values="3.2;8;8" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0;0" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="531" cy="38" r="3" fill="#22C55E" filter="url(#si-glow)"/>
+      <text x="540" y="41.5" class="si-mono" font-size="9.5" font-weight="700" fill="#4ADE80">LIVE</text>
+    </g>
+
+    <text x="330" y="82" class="si-sans" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#F8FAFC">4 Live Apps</text>
+    <text x="330" y="106" class="si-sans" font-size="12.5" font-weight="500" fill="#94A3B8">App Store &amp; Google Play</text>
+
+    <!-- Store Pills -->
+    <rect x="330" y="124" width="114" height="26" rx="7" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <circle cx="343" cy="137" r="3" fill="#38BDF8"/>
+    <text x="352" y="141" class="si-mono" font-size="10.5" font-weight="600" fill="#E2E8F0">App Store</text>
+
+    <rect x="452" y="124" width="120" height="26" rx="7" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <circle cx="465" cy="137" r="3" fill="#34D399"/>
+    <text x="474" y="141" class="si-mono" font-size="10.5" font-weight="600" fill="#E2E8F0">Google Play</text>
+  </g>
+
+  <!-- ================= CARD 3: 2 Years ================= -->
+  <g>
+    <rect x="608" y="12" width="282" height="156" rx="14" fill="#161B22"/>
+    <g clip-path="url(#si-clip-3)">
+      <rect x="608" y="12" width="282" height="3" fill="url(#si-bar-3)"/>
+      <rect x="510" y="12" width="90" height="3" fill="url(#si-shimmer)">
+        <animate attributeName="x" values="510;920" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="608" y="12" width="282" height="156" rx="14" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+    <text x="628" y="42" class="si-mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#64748B">EXPERIENCE</text>
+    <text x="628" y="82" class="si-sans" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#F8FAFC">2 Years</text>
+    <text x="628" y="106" class="si-sans" font-size="12.5" font-weight="500" fill="#94A3B8">Production Mobile Engineering</text>
+
+    <!-- Stack Strip -->
+    <rect x="628" y="124" width="242" height="26" rx="7" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <circle cx="641" cy="137" r="3" fill="#14B8A6">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="651" y="141" class="si-mono" font-size="10.5" font-weight="600" fill="#38BDF8">Flutter · Dart · iOS · Android</text>
+  </g>
+
+  <!-- ================= CARD 4: B.Sc. '26 (83.16%) ================= -->
+  <g>
+    <rect x="906" y="12" width="282" height="156" rx="14" fill="#161B22"/>
+    <g clip-path="url(#si-clip-4)">
+      <rect x="906" y="12" width="282" height="3" fill="url(#si-bar-4)"/>
+      <rect x="810" y="12" width="90" height="3" fill="url(#si-shimmer)">
+        <animate attributeName="x" values="810;1220" dur="4.2s" begin="2.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="906" y="12" width="282" height="156" rx="14" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+    <text x="926" y="42" class="si-mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#64748B">CREDENTIALS</text>
+    <text x="926" y="81" class="si-sans" font-size="24" font-weight="800" letter-spacing="-0.4" fill="#F8FAFC">B.Sc. &apos;26 (83.16%)</text>
+    <text x="926" y="106" class="si-sans" font-size="12.5" font-weight="500" fill="#94A3B8">Mansoura Univ. · ITI · 10 Cisco</text>
+
+    <!-- Honors & Track Strip -->
+    <rect x="926" y="124" width="246" height="26" rx="7" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <circle cx="939" cy="137" r="3" fill="#818CF8"/>
+    <text x="949" y="141" class="si-mono" font-size="10.2" font-weight="600" fill="#A7F3D0">Very Good · ECE &amp; Mobile Track</text>
+  </g>
+</svg>

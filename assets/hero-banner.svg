@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Moatasem Nagy — Mobile Software Engineer">
+  <defs>
+    <!-- Clip path for outer rounded card -->
+    <clipPath id="hb-card-clip">
+      <rect x="12" y="12" width="1176" height="316" rx="16"/>
+    </clipPath>
+
+    <!-- Clip path for smartphone inner screen -->
+    <clipPath id="hb-screen-clip">
+      <rect x="885" y="40" width="148" height="258" rx="21"/>
+    </clipPath>
+
+    <!-- Architectural grid pattern -->
+    <pattern id="hb-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="0.7" stroke-opacity="0.32"/>
+      <circle cx="0" cy="0" r="1" fill="#38BDF8" fill-opacity="0.16"/>
+    </pattern>
+
+    <!-- Aurora radial gradients -->
+    <radialGradient id="hb-aurora-teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#14B8A6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hb-aurora-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hb-aurora-deep" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Top accent shimmer gradient -->
+    <linearGradient id="hb-top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#14B8A6" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Phone metallic rim gradient -->
+    <linearGradient id="hb-phone-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#30363D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <!-- Phone screen glass sheen -->
+    <linearGradient id="hb-screen-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- Telemetry chart gradient -->
+    <linearGradient id="hb-chart-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+
+    <linearGradient id="hb-chart-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Divider fade -->
+    <linearGradient id="hb-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft glow filter -->
+    <filter id="hb-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .hb-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .hb-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <!-- GitHub Dark Canvas -->
+  <rect width="1200" height="340" fill="#0D1117"/>
+
+  <!-- Card Frame Base -->
+  <rect x="12" y="12" width="1176" height="316" rx="16" fill="#161B22"/>
+
+  <!-- Clipped Card Interior -->
+  <g clip-path="url(#hb-card-clip)">
+    <!-- Architectural Grid -->
+    <rect x="12" y="12" width="1176" height="316" fill="url(#hb-grid)"/>
+
+    <!-- Breathing Aurora Layers -->
+    <ellipse cx="220" cy="80" rx="340" ry="200" fill="url(#hb-aurora-teal)">
+      <animateTransform attributeName="transform" type="translate" values="-20,-10; 40,18; -20,-10" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"/>
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <ellipse cx="965" cy="175" rx="300" ry="210" fill="url(#hb-aurora-cyan)">
+      <animateTransform attributeName="transform" type="translate" values="15,12; -28,-14; 15,12" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"/>
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <ellipse cx="560" cy="310" rx="280" ry="150" fill="url(#hb-aurora-deep)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -35,-12; 0,0" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Subtle Vertical Architectural Guide Lines -->
+    <line x1="752" y1="12" x2="752" y2="328" stroke="#30363D" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.5"/>
+    <circle cx="752" cy="48" r="2.5" fill="#14B8A6" fill-opacity="0.55"/>
+    <circle cx="752" cy="292" r="2.5" fill="#38BDF8" fill-opacity="0.55"/>
+
+    <!-- Animated Top Shimmer Bar -->
+    <rect x="-320" y="12" width="420" height="2.5" fill="url(#hb-top-accent)">
+      <animate attributeName="x" values="-380;1220" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Card Outer Border -->
+  <rect x="12" y="12" width="1176" height="316" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- ================= LEFT SIDE (x: 56..720) ================= -->
+
+  <!-- Live Pulsing Status Badge -->
+  <g>
+    <rect x="56" y="44" width="302" height="28" rx="14" fill="#0D1117" fill-opacity="0.86" stroke="#14B8A6" stroke-width="1" stroke-opacity="0.48"/>
+    <!-- Animated Ripple Ring -->
+    <circle cx="76" cy="58" r="4" fill="none" stroke="#22C55E" stroke-width="1.5">
+      <animate attributeName="r" values="4;11;11" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Solid Core Dot -->
+    <circle cx="76" cy="58" r="4" fill="#22C55E" filter="url(#hb-glow)"/>
+    <text x="90" y="62" class="hb-mono" font-size="11" font-weight="600" letter-spacing="1.0" fill="#A7F3D0">OPEN TO MOBILE ENGINEERING ROLES</text>
+  </g>
+
+  <!-- Hero Title -->
+  <text x="56" y="126" class="hb-sans" font-size="48" font-weight="800" letter-spacing="-1.1" fill="#F8FAFC">Moatasem Nagy</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="162" class="hb-sans" font-size="19.5" font-weight="600" fill="#38BDF8">Mobile Software Engineer  ·  Flutter  ·  iOS &amp; Android</text>
+
+  <!-- Value Strip -->
+  <text x="56" y="196" class="hb-sans" font-size="14.5" font-weight="500" fill="#94A3B8">2 Years Experience  ·  2,424+ Contributions / Yr  ·  Live on App Store &amp; Google Play</text>
+
+  <!-- Subtle Gradient Divider -->
+  <rect x="56" y="218" width="636" height="1" fill="url(#hb-divider)"/>
+
+  <!-- 4 Dark-Glass Skill Tags -->
+  <g>
+    <!-- Tag 1: Clean Architecture -->
+    <rect x="56" y="238" width="160" height="34" rx="9" fill="#0D1117" fill-opacity="0.78" stroke="#30363D" stroke-width="1"/>
+    <circle cx="74" cy="255" r="3.5" fill="#14B8A6"/>
+    <text x="86" y="259.5" class="hb-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Clean Architecture</text>
+
+    <!-- Tag 2: BLoC / Cubit -->
+    <rect x="228" y="238" width="124" height="34" rx="9" fill="#0D1117" fill-opacity="0.78" stroke="#30363D" stroke-width="1"/>
+    <circle cx="246" cy="255" r="3.5" fill="#38BDF8"/>
+    <text x="258" y="259.5" class="hb-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">BLoC / Cubit</text>
+
+    <!-- Tag 3: GraphQL & REST -->
+    <rect x="364" y="238" width="144" height="34" rx="9" fill="#0D1117" fill-opacity="0.78" stroke="#30363D" stroke-width="1"/>
+    <circle cx="382" cy="255" r="3.5" fill="#22C55E"/>
+    <text x="394" y="259.5" class="hb-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">GraphQL &amp; REST</text>
+
+    <!-- Tag 4: Shorebird OTA -->
+    <rect x="520" y="238" width="136" height="34" rx="9" fill="#0D1117" fill-opacity="0.78" stroke="#30363D" stroke-width="1"/>
+    <circle cx="538" cy="255" r="3.5" fill="#A855F7"/>
+    <text x="550" y="259.5" class="hb-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Shorebird OTA</text>
+  </g>
+
+  <!-- Subtle Engineering Footnote -->
+  <text x="56" y="302" class="hb-mono" font-size="11" fill="#64748B">// Cairo &amp; GCC  ·  Feature-First Systems  ·  Zero-Downtime OTA Delivery</text>
+
+  <!-- ================= RIGHT SIDE (x: 780..1150) ================= -->
+
+  <!-- Orbiting / Technical Accent Ring behind Phone -->
+  <circle cx="959" cy="170" r="124" fill="none" stroke="#14B8A6" stroke-width="1" stroke-dasharray="3 8" stroke-opacity="0.28">
+    <animateTransform attributeName="transform" type="rotate" from="0 959 170" to="360 959 170" dur="38s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="959" cy="170" r="100" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="10 14" stroke-opacity="0.22">
+    <animateTransform attributeName="transform" type="rotate" from="360 959 170" to="0 959 170" dur="28s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Floating 3D-Styled Glassmorphic Smartphone Mockup -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,5; 0,-6; 0,5" dur="5.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"/>
+
+    <!-- Soft Ground Shadow -->
+    <ellipse cx="960" cy="316" rx="70" ry="8" fill="#000000" fill-opacity="0.45">
+      <animate attributeName="rx" values="72;60;72" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.48;0.26;0.48" dur="5.2s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- 3D Side Depth Chassis -->
+    <rect x="881" y="34" width="166" height="278" rx="28" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+
+    <!-- Side Hardware Buttons -->
+    <rect x="873" y="88" width="3" height="22" rx="1.5" fill="#334155"/>
+    <rect x="873" y="118" width="3" height="34" rx="1.5" fill="#334155"/>
+    <rect x="1042" y="106" width="3" height="40" rx="1.5" fill="#38BDF8" fill-opacity="0.5"/>
+
+    <!-- Main Phone Frame -->
+    <rect x="876" y="30" width="166" height="278" rx="28" fill="#0B111A" stroke="url(#hb-phone-rim)" stroke-width="1.8"/>
+
+    <!-- Inner Display Surface -->
+    <rect x="885" y="40" width="148" height="258" rx="21" fill="#0D1117" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Clipped Screen UI -->
+    <g clip-path="url(#hb-screen-clip)">
+      <!-- Subtle top radial tint inside phone -->
+      <ellipse cx="959" cy="70" rx="88" ry="60" fill="url(#hb-aurora-cyan)" opacity="0.5"/>
+
+      <!-- Dynamic Island -->
+      <rect x="934" y="47" width="50" height="11" rx="5.5" fill="#020617"/>
+      <circle cx="973" cy="52.5" r="2" fill="#1E293B"/>
+      <circle cx="973" cy="52.5" r="0.9" fill="#38BDF8" fill-opacity="0.7"/>
+
+      <!-- Mini App Header -->
+      <circle cx="904" cy="72" r="5" fill="#14B8A6" fill-opacity="0.22" stroke="#14B8A6" stroke-width="1"/>
+      <circle cx="904" cy="72" r="2" fill="#14B8A6"/>
+      <text x="914" y="75" class="hb-mono" font-size="8.2" font-weight="700" fill="#E2E8F0">FLUTTER PROD</text>
+      <circle cx="1017" cy="72" r="2.5" fill="#22C55E">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- UI Card 1: Telemetry & Pulse Chart -->
+      <rect x="895" y="84" width="128" height="86" rx="10" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+      <text x="903" y="99" class="hb-mono" font-size="7.2" fill="#64748B">LIVE TELEMETRY</text>
+      <text x="987" y="99" class="hb-mono" font-size="7.2" font-weight="700" fill="#14B8A6">60 FPS</text>
+
+      <!-- Subtle Chart Grid -->
+      <line x1="903" y1="120" x2="1015" y2="120" stroke="#30363D" stroke-width="0.6" stroke-dasharray="2 3"/>
+      <line x1="903" y1="140" x2="1015" y2="140" stroke="#30363D" stroke-width="0.6" stroke-dasharray="2 3"/>
+
+      <!-- Area Fill under Telemetry Curve -->
+      <path d="M 903 152 L 918 144 L 933 148 L 948 126 L 964 134 L 980 114 L 996 122 L 1015 108 L 1015 158 L 903 158 Z" fill="url(#hb-chart-fill)"/>
+
+      <!-- Base Telemetry Line -->
+      <path d="M 903 152 L 918 144 L 933 148 L 948 126 L 964 134 L 980 114 L 996 122 L 1015 108" fill="none" stroke="url(#hb-chart-line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Animated Pulse Sweep on Telemetry Line -->
+      <path d="M 903 152 L 918 144 L 933 148 L 948 126 L 964 134 L 980 114 L 996 122 L 1015 108" fill="none" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24 140" filter="url(#hb-glow)">
+        <animate attributeName="stroke-dashoffset" values="164;0" dur="2.6s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- Moving Beacon Dot -->
+      <circle r="3" fill="#38BDF8" filter="url(#hb-glow)">
+        <animateMotion path="M 903 152 L 918 144 L 933 148 L 948 126 L 964 134 L 980 114 L 996 122 L 1015 108" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- UI Card 2: OTA Sync & Build Card -->
+      <rect x="895" y="178" width="128" height="54" rx="10" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+      <text x="903" y="193" class="hb-mono" font-size="7.2" fill="#94A3B8">SHOREBIRD PATCH</text>
+      <text x="990" y="193" class="hb-mono" font-size="7.2" font-weight="700" fill="#38BDF8">READY</text>
+
+      <!-- Progress Track 1 -->
+      <rect x="903" y="202" width="112" height="5" rx="2.5" fill="#0D1117"/>
+      <rect x="903" y="202" width="84" height="5" rx="2.5" fill="#14B8A6">
+        <animate attributeName="width" values="68;108;68" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"/>
+      </rect>
+
+      <!-- Progress Track 2 -->
+      <rect x="903" y="214" width="112" height="5" rx="2.5" fill="#0D1117"/>
+      <rect x="903" y="214" width="90" height="5" rx="2.5" fill="#38BDF8">
+        <animate attributeName="width" values="94;60;94" dur="3.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"/>
+      </rect>
+
+      <!-- UI Card 3: Bottom Dual App Tiles -->
+      <rect x="895" y="240" width="60" height="40" rx="9" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+      <circle cx="906" cy="253" r="3" fill="#14B8A6"/>
+      <text x="913" y="256" class="hb-mono" font-size="7.5" font-weight="700" fill="#E2E8F0">BLoC</text>
+      <text x="903" y="270" class="hb-mono" font-size="6.8" fill="#64748B">Clean Arch</text>
+
+      <rect x="963" y="240" width="60" height="40" rx="9" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+      <circle cx="974" cy="253" r="3" fill="#38BDF8"/>
+      <text x="981" y="256" class="hb-mono" font-size="7.5" font-weight="700" fill="#E2E8F0">GQL</text>
+      <text x="971" y="270" class="hb-mono" font-size="6.8" fill="#64748B">Realtime</text>
+
+      <!-- Home Indicator -->
+      <rect x="934" y="288" width="50" height="3.5" rx="1.75" fill="#475569"/>
+
+      <!-- Glass Screen Sheen Overlay -->
+      <polygon points="885,40 1000,40 885,200" fill="url(#hb-screen-sheen)"/>
+    </g>
+  </g>
+
+  <!-- Floating Mini Widget Pill 1: 99.9% Crash-Free (layered cleanly on left bezel, zero screen text overlap) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4; 0,5; 0,-4" dur="4.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"/>
+    <rect x="752" y="74" width="141" height="36" rx="11" fill="#161B22" fill-opacity="0.96" stroke="#14B8A6" stroke-width="1.1" stroke-opacity="0.65"/>
+    <circle cx="769" cy="92" r="4.5" fill="#22C55E" fill-opacity="0.22" stroke="#22C55E" stroke-width="1.2"/>
+    <circle cx="769" cy="92" r="2" fill="#22C55E"/>
+    <text x="780" y="96" class="hb-mono" font-size="10.8" font-weight="700" fill="#F8FAFC">99.9% <tspan fill="#34D399" font-weight="600">Crash-Free</tspan></text>
+  </g>
+
+  <!-- Floating Mini Widget Pill 2: iOS & Android (layered cleanly on right bezel, zero screen text overlap) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,5; 0,-4; 0,5" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"/>
+    <rect x="1024" y="232" width="128" height="36" rx="11" fill="#161B22" fill-opacity="0.96" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.65"/>
+    <circle cx="1040" cy="250" r="4.5" fill="#38BDF8" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="1040" cy="250" r="2" fill="#38BDF8"/>
+    <text x="1050" y="254" class="hb-mono" font-size="10.8" font-weight="700" fill="#F8FAFC">iOS <tspan fill="#38BDF8">&amp;</tspan> Android</text>
+  </g>
+</svg>

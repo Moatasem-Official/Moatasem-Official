@@ -1,73 +1,69 @@
-<!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Moatasem%20Nagy&fontSize=40&fontAlignY=35&animation=fadeIn&fontColor=ffffff" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Moatasem Nagy — Mobile Software Engineer" width="100%" />
 </div>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/eng-moatasem-nagy/"><img src="https://img.shields.io/badge/LinkedIn-eng--moatasem--nagy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:moatasemnagy3@gmail.com"><img src="https://img.shields.io/badge/Email-moatasemnagy3%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://apps.apple.com/app/id6835717040"><img src="https://img.shields.io/badge/West%20Story-App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="West Story on App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.weststory.app"><img src="https://img.shields.io/badge/West%20Story-Google%20Play-01875F?style=for-the-badge&logo=google-play&logoColor=white" alt="West Story on Google Play" /></a>
+  <a href="https://apps.apple.com/app/id6761579224"><img src="https://img.shields.io/badge/Aljar%20L--Aljar-App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Aljar L-Aljar on App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar"><img src="https://img.shields.io/badge/Aljar%20L--Aljar-Google%20Play-01875F?style=for-the-badge&logo=google-play&logoColor=white" alt="Aljar L-Aljar on Google Play" /></a>
+</p>
+
+<br />
+
+Mobile Software Engineer with **2 years of experience** shipping production cross-platform applications (**iOS & Android**) across Egypt and Saudi Arabia, backed by **2,424+ contributions** over the past year. I hold a 2026 **B.Sc. in Electronics & Communications Engineering** from Mansoura University (**Very Good, 83.16%**), graduated from the **ITI Mobile Applications (Flutter)** track, and earned **10x Cisco Networking Academy** certifications. My work centers on Feature-First Clean Architecture, predictable state management (**BLoC / Cubit**), real-time client-server systems, Saudi & MENA payment integrations, and zero-downtime **Shorebird OTA** delivery.
+
+<br />
+
 <div align="center">
-  <h3>
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Software+Engineer;Mobile+Applications+Developer;Expert+in+Flutter+%26+Dart;Mastering+Clean+Architecture" alt="Typing SVG" />
-    </a>
-  </h3>
-  <p>
-    <em>Building high-performance, beautiful, and scalable mobile experiences.</em>
-  </p>
+  <img src="./assets/shipped-impact.svg" alt="Engineering Highlights" width="100%" />
 </div>
 
----
+<br />
 
-<table align="center" width="100%">
-  <tr>
-    <td width="55%" valign="top">
-      <h3>🚀 Who Am I?</h3>
-      <p>I'm a passionate <b>Software Engineer</b> with over <b>1.5 years of experience</b> (since Feb 2025) in crafting top-tier mobile applications. I believe in writing clean, maintainable, and robust code to bring ideas to life.</p>
-      <ul>
-        <li>📱 <b>Core Stack:</b> Flutter, Dart</li>
-        <li>🏛️ <b>Architecture:</b> Clean Architecture, MVC, MVVM</li>
-        <li>🧩 <b>State Management:</b> BLoC, Cubit, Provider</li>
-        <li>☁️ <b>Backend/Database:</b> Firebase, Supabase, RESTful APIs</li>
-      </ul>
-    </td>
-    <td width="45%" valign="top" align="center">
-      <h3>🌍 Contact & Connect</h3>
-      <br>
-      <p align="center">
-        <a href="https://www.linkedin.com/in/eng-moatasem-nagy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-        <br><br>
-        <a href="mailto:moatasemnagy3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-      </p>
-      <br>
-      <div align="center">
-        <img src="https://komarev.com/ghpvc/?username=Moatasem-Official&label=Profile%20Views&color=2196F3&style=flat-square" alt="Profile Views" />
-      </div>
-    </td>
-  </tr>
-</table>
+## Shipped Production Apps & Engineering Case Studies
 
----
+| Project | Status & Scope | Architecture & Engineering Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **West Story** | **Live Production** · Saudi E-Commerce | Bilingual **AR/EN** (RTL/LTR) Shopify Flutter app using **GraphQL + REST** sync, **Moyasar / Apple Pay / STC Pay / Tabby / Tamara** checkout, **Socket.IO** updates, **Shorebird OTA**, and **Sentry** telemetry. | [Case Study](https://github.com/Moatasem-Official/west-story-showcase) · [App Store](https://apps.apple.com/app/id6835717040) · [Google Play](https://play.google.com/store/apps/details?id=com.weststory.app) |
+| **Aljar L-Aljar** | **Live & Ongoing** · Saudi Food Delivery | Multi-app Flutter ecosystem (**Customer + Admin / Restaurant / Driver**) with live **Google Maps** tracking, **WebSockets**, **Paymob** payments, in-app **Wallet / Loyalty**, and **Shorebird OTA**. | [Case Study](https://github.com/Moatasem-Official/aljar-delivery-showcase) · [App Store](https://apps.apple.com/app/id6761579224) · [Google Play](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar) |
+| **EduEye** | **2026 B.Sc. Graduation Project** · Smart School IoT | **30+ module** multi-role Flutter ecosystem (Parent, Teacher, Admin) featuring **NFC** gate & absence **FCM** alerts, an **AI voice assistant**, **Stripe** tuition payments, and **Biometric** auth. | [Case Study](https://github.com/Moatasem-Official/edueye-smart-school) |
+| **Flutter Clean BLoC Blueprint** | **Open-Source** · Architecture Template | Production-ready Feature-First **Clean Architecture** starter with **BLoC**, **GetIt** DI, typed **Dio** networking, **Unit & BLoC tests**, and **GitHub Actions** CI. | [Repository](https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint) |
 
-### 💻 Arsenal & Tech Stack
+<br />
+
+## How I Engineer Mobile Apps
 
 <div align="center">
-  <p>Languages, Frameworks & Tools I use to bring ideas to life:</p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,git,github,android,apple,vscode,linux,bash&perline=11" alt="Tech Stack" />
-  </a>
+  <img src="./assets/architecture-flow.svg" alt="Production Mobile Architecture Flow" width="100%" />
 </div>
 
----
+- **Strict Feature-First Boundaries:** Features own their `presentation`, `domain`, and `data` layers independently. Business rules live in pure Dart use cases with explicit `Either<Failure, T>` error contracts rather than leaking SDK or HTTP details into the UI.
+- **Deterministic State & Real-Time Resilience:** BLoC and Cubit transitions are kept explicit and testable, while WebSocket / Socket.IO streams and Dio interceptors handle token refresh, reconnects, and RTL/LTR localization without dropping active user flows.
+- **Observable Releases Without Store Bottlenecks:** Production builds ship with structured **Sentry** crash/breadcrumb context and **Shorebird OTA** code push, enabling hotfixes to reach iOS and Android users immediately alongside CI-verified store releases.
 
-### 🐍 Contribution Map (Interactive Snake)
+<br />
+
+## Core Technical Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Mobile & Core** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-161B22?style=flat-square&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=161B22) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Architecture & State** | ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-14B8A6?style=flat-square) ![BLoC / Cubit](https://img.shields.io/badge/BLoC_%2F_Cubit-38BDF8?style=flat-square) ![GetIt](https://img.shields.io/badge/GetIt_DI-161B22?style=flat-square) ![Dartz / Either](https://img.shields.io/badge/Either_Error_Handling-161B22?style=flat-square) |
+| **Networking & Real-Time** | ![Dio](https://img.shields.io/badge/Dio_REST-161B22?style=flat-square) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-161B22?style=flat-square&logo=socketdotio&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-38BDF8?style=flat-square) ![Hive](https://img.shields.io/badge/Hive_%2F_Local_Cache-161B22?style=flat-square) |
+| **Payments & Location** | ![Apple Pay](https://img.shields.io/badge/Apple_Pay-161B22?style=flat-square&logo=applepay&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Moyasar](https://img.shields.io/badge/Moyasar-14B8A6?style=flat-square) ![Tabby & Tamara](https://img.shields.io/badge/Tabby_%26_Tamara-161B22?style=flat-square) ![Paymob](https://img.shields.io/badge/Paymob-0A66C2?style=flat-square) ![Google Maps](https://img.shields.io/badge/Google_Maps_SDK-4285F4?style=flat-square&logo=googlemaps&logoColor=white) |
+| **Firebase, Release & CI/CD** | ![Firebase](https://img.shields.io/badge/Firebase_Auth_%26_FCM-FFCA28?style=flat-square&logo=firebase&logoColor=161B22) ![Shorebird](https://img.shields.io/badge/Shorebird_OTA-38BDF8?style=flat-square) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![App Store & Play Console](https://img.shields.io/badge/App_Store_%26_Play_Console-161B22?style=flat-square) |
+
+<br />
+
+## Contribution Activity
 
 <div align="center">
-  <p><i>The snake eats my commits to grow! Generated daily by GitHub Actions.</i></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Moatasem-Official/Moatasem-Official/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Moatasem-Official/Moatasem-Official/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Moatasem-Official/Moatasem-Official/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Moatasem-Official/Moatasem-Official/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Moatasem-Official/Moatasem-Official/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Moatasem-Official/Moatasem-Official/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer" width="100%" />
 </div>

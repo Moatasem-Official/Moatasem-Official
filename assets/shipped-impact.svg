@@ -56,7 +56,7 @@
     </g>
     <rect x="12" y="12" width="282" height="156" rx="14" fill="none" stroke="#30363D" stroke-width="1.2"/>
     <text x="32" y="42" class="si-mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#64748B">LIVE CONTRIBUTIONS</text>
-    <text x="32" y="82" class="si-sans" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#F8FAFC">2,435</text>
+    <text x="32" y="82" class="si-sans" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#F8FAFC">2,436</text>
     <text x="32" y="106" class="si-sans" font-size="12.5" font-weight="500" fill="#94A3B8">Contributions (Last 12 Months)</text>
     <g>
       <rect x="32" y="137" width="14" height="15" rx="3" fill="#15803D">

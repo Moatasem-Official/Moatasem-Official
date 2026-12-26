@@ -241,7 +241,7 @@ def render_hero_banner(contribs: int, exp_long: str, public_repos: int, synced_d
     <text x="550" y="259.5" class="hb-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Shorebird OTA</text>
   </g>
 
-  <text x="56" y="302" class="hb-mono" font-size="11" fill="#64748B">// LIVE SYNC ({synced_date})  ·  {public_repos} Public Repos  ·  Cairo, GCC &amp; Remote</text>
+  <text x="56" y="302" class="hb-mono" font-size="11" fill="#64748B">// LIVE SYNC ({synced_date})  ·  {public_repos} Public Repos  ·  Egypt · Open to On-Site, Hybrid &amp; Remote</text>
 
   <!-- RIGHT SIDE -->
   <circle cx="959" cy="170" r="124" fill="none" stroke="#14B8A6" stroke-width="1" stroke-dasharray="3 8" stroke-opacity="0.28">

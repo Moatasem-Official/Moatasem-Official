@@ -5,15 +5,25 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/eng-moatasem-nagy/"><img src="https://img.shields.io/badge/LinkedIn-eng--moatasem--nagy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:moatasemnagy3@gmail.com"><img src="https://img.shields.io/badge/Email-moatasemnagy3%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  &nbsp;&nbsp;
+  <img src="./assets/logos/west-story.png" width="20" height="20" alt="West Story" />
   <a href="https://apps.apple.com/app/west-story/id6835717040"><img src="https://img.shields.io/badge/West%20Story-App%20Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="West Story on App Store" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.weststory.app"><img src="https://img.shields.io/badge/West%20Story-Google%20Play-01875F?style=flat-square&logo=google-play&logoColor=white" alt="West Story on Google Play" /></a>
+  &nbsp;&nbsp;
+  <img src="./assets/logos/aljar-customer.png" width="20" height="20" alt="Aljar L-Aljar" />
   <a href="https://apps.apple.com/app/aljar-l-aljar/id6761579224"><img src="https://img.shields.io/badge/Aljar%20L--Aljar-App%20Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="Aljar L-Aljar on App Store" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar"><img src="https://img.shields.io/badge/Aljar%20L--Aljar-Google%20Play-01875F?style=flat-square&logo=google-play&logoColor=white" alt="Aljar L-Aljar on Google Play" /></a>
 </p>
 
+<!-- LIVE_STATS_START -->
+<p align="center">
+  <sub>⚡ <strong>Live Sync (2026-12-27):</strong> <strong>2,485+</strong> Yearly Contributions · <strong>99+ PRs</strong> (97 Merged · 3% Share) · <strong>8</strong> Public Repos · <img src="./assets/logos/west-story.png" width="20" height="20" alt="West Story" /> <strong>West Story</strong> <code>v1.0.2</code> · <img src="./assets/logos/aljar-customer.png" width="20" height="20" alt="Aljar L-Aljar" /> <strong>Aljar L-Aljar</strong> <code>v1.9.22</code> · <strong>2+ Years</strong> Experience</sub>
+</p>
+<!-- LIVE_STATS_END -->
+
 <br />
 
-Mobile Software Engineer with **2 years of experience** shipping production cross-platform applications (**iOS & Android**) across Egypt and Saudi Arabia, backed by **2,434+ contributions** over the past year. I hold a 2026 **B.Sc. in Electronics & Communications Engineering** from the **Faculty of Engineering, Mansoura University** (**Very Good, 83.16%**), graduated from the **ITI Mobile Applications (Flutter)** track, and earned **10x Cisco Networking Academy** certifications. My work centers on Feature-First Clean Architecture, predictable state management (**BLoC / Cubit**), real-time client-server systems, Saudi & MENA payment integrations, and zero-downtime **Shorebird OTA** delivery.
+**Freelance Mobile Engineer · Saudi Arabia & Egypt** with **2+ years of experience** shipping production cross-platform applications (**iOS & Android**), backed by **2,485+ contributions** and **99+ PRs** over the past year. Location: **Egypt · Open to On-Site, Hybrid & Remote**. I hold a 2026 **B.Sc. in Electronics & Communications Engineering** from the **Faculty of Engineering, Mansoura University** (**Very Good, 83.16%**), graduated from the **ITI Mobile Applications (Flutter)** track, and earned **10x Cisco Networking Academy** certifications. My work centers on Feature-First Clean Architecture, predictable state management (**BLoC / Cubit**), real-time client-server systems, Saudi & MENA payment integrations, and zero-downtime **Shorebird OTA** delivery.
 
 <br />
 
@@ -29,9 +39,9 @@ Commercial client repositories remain private under NDA; each public showcase be
 
 | Project | Status & Scope | Architecture & Engineering Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **West Story** | **Live Production** · Saudi E-Commerce | Bilingual **AR/EN** (RTL/LTR) Shopify Flutter app using **GraphQL + REST** sync, **Moyasar / Apple Pay / STC Pay / Tabby / Tamara** checkout, **Socket.IO** updates, **Shorebird OTA**, and **Sentry** telemetry. | [Showcase & Screens](https://github.com/Moatasem-Official/west-story-showcase) · [App Store](https://apps.apple.com/app/west-story/id6835717040) · [Google Play](https://play.google.com/store/apps/details?id=com.weststory.app) |
-| **Aljar L-Aljar** | **Live & Ongoing** · Saudi Food Delivery | Multi-app Flutter ecosystem (**Customer + Admin / Restaurant / Driver**) with live **Google Maps** tracking, **WebSockets**, **Paymob** payments, in-app **Wallet / Loyalty**, and **Shorebird OTA**. | [Showcase & Screens](https://github.com/Moatasem-Official/aljar-delivery-showcase) · [App Store](https://apps.apple.com/app/aljar-l-aljar/id6761579224) · [Google Play](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar) |
-| **EduEye** | **2026 B.Sc. Graduation Project** · Smart School IoT | **30+ module** multi-role Flutter ecosystem (Parent, Teacher, Admin) featuring **NFC** gate & absence **FCM** alerts, an **AI voice assistant**, **Stripe** tuition payments, and **Biometric** auth. | [Showcase & Screens](https://github.com/Moatasem-Official/edueye-smart-school) |
+| <img src="./assets/logos/west-story.png" width="20" height="20" alt="West Story" /> **West Story** | **Live Production** · Saudi E-Commerce | Bilingual **AR/EN** (RTL/LTR) Shopify Flutter app using **GraphQL + REST** sync, **Moyasar / Apple Pay / STC Pay / Tabby / Tamara** checkout, **Socket.IO** updates, **Shorebird OTA**, and **Sentry** telemetry. | [Showcase & Screens](https://github.com/Moatasem-Official/west-story-showcase) · [App Store](https://apps.apple.com/app/west-story/id6835717040) · [Google Play](https://play.google.com/store/apps/details?id=com.weststory.app) |
+| <img src="./assets/logos/aljar-customer.png" width="20" height="20" alt="Aljar L-Aljar" /> **Aljar L-Aljar** | **Live & Ongoing** · Saudi Food Delivery | Multi-app Flutter ecosystem (**Customer + Admin / Restaurant / Driver**) with live **Google Maps** tracking, **WebSockets**, **Paymob** payments, in-app **Wallet / Loyalty**, and **Shorebird OTA**. | [Showcase & Screens](https://github.com/Moatasem-Official/aljar-delivery-showcase) · [App Store](https://apps.apple.com/app/aljar-l-aljar/id6761579224) · [Google Play](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar) |
+| <img src="./assets/logos/edueye.png" width="20" height="20" alt="EduEye" /> **EduEye** | **2026 B.Sc. Graduation Project** · Smart School IoT | **30+ module** multi-role Flutter ecosystem (Parent, Teacher, Admin) featuring **NFC** gate & absence **FCM** alerts, an **AI voice assistant**, **Stripe** tuition payments, and **Biometric** auth. | [Showcase & Screens](https://github.com/Moatasem-Official/edueye-smart-school) |
 | **Flutter Clean BLoC Blueprint** | **Open-Source** · Architecture Template | Production-ready Feature-First **Clean Architecture** starter with **BLoC**, **GetIt** DI, typed **Dio** networking, **Unit & BLoC tests**, and **GitHub Actions** CI. | [Source Code & CI](https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint) |
 
 <br />
@@ -69,3 +79,9 @@ Commercial client repositories remain private under NDA; each public showcase be
     <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Moatasem-Official/Moatasem-Official/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
+
+<br />
+
+<p align="center">
+  <sub>Freelance Mobile Engineer · Saudi Arabia &amp; Egypt · Location: Egypt · Open to On-Site, Hybrid &amp; Remote · <a href="mailto:moatasemnagy3@gmail.com">moatasemnagy3@gmail.com</a> · <a href="https://www.linkedin.com/in/eng-moatasem-nagy/">LinkedIn</a></sub>
+</p>

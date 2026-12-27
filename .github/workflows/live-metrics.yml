@@ -26,18 +26,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate live profile SVGs
+      - name: Regenerate live profile SVGs and README stats
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
         run: python .github/scripts/update_svgs.py
 
-      - name: Commit and push updated SVGs if changed
+      - name: Commit and push updated SVGs and README if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/hero-banner.svg assets/shipped-impact.svg
+          git add assets/hero-banner.svg assets/shipped-impact.svg README.md
           if ! git diff --cached --quiet; then
-            git commit -m "Update live profile metrics SVGs [skip ci]"
+            git commit -m "Update live profile metrics SVGs & README [skip ci]"
             git push
           else
             echo "No live SVG metric changes."

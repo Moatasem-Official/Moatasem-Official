@@ -11,7 +11,17 @@
 </p>
 
 <p align="center">
-  <sub>⚡ <strong>Live Sync (2026-12-27):</strong> <strong>2,535+</strong> Yearly Contributions · <strong>99+ PRs</strong> (97 Merged · 2% Share) · <strong>8</strong> Public Repos · <img src="./assets/logos/west-story.png" width="20" height="20" alt="West Story" /> <strong>West Story</strong> <code>v1.0.2</code> · <img src="./assets/logos/aljar-customer.png" width="20" height="20" alt="Aljar L-Aljar" /> <strong>Aljar L-Aljar</strong> <code>v1.9.22</code> · <strong>2+ Years</strong> Experience</sub>
+  <a href="https://github.com/Moatasem-Official/west-story-showcase"><img src="./assets/cards/west-story-card.svg" width="386" alt="West Story — Luxury Saudi E-Commerce" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Moatasem-Official/aljar-delivery-showcase"><img src="./assets/cards/aljar-card.svg" width="386" alt="Aljar L-Aljar — Saudi Multi-App Food Delivery" /></a>
+</p>
+
+<p align="center">
+  <a href="https://apps.apple.com/app/west-story/id6835717040"><img src="./assets/badges/app-store.svg" width="188" height="38" alt="West Story on App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.weststory.app"><img src="./assets/badges/google-play.svg" width="188" height="38" alt="West Story on Google Play" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://apps.apple.com/app/aljar-l-aljar/id6761579224"><img src="./assets/badges/app-store.svg" width="188" height="38" alt="Aljar L-Aljar on App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar"><img src="./assets/badges/google-play.svg" width="188" height="38" alt="Aljar L-Aljar on Google Play" /></a>
 </p>
 
 <br />

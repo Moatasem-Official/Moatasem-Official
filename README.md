@@ -36,15 +36,20 @@
 
 <br />
 
-## Shipped Production Apps & Engineering Case Studies
+## Shipped Production Apps, Showcases & Open-Source Codebases
 
-Commercial client repositories remain private under NDA; each public showcase below documents the live architecture and app screens alongside verified App Store and Google Play releases, while **Flutter Clean BLoC Blueprint** provides runnable, CI-tested open-source code.
+To balance commercial confidentiality with engineering transparency, my public GitHub repositories fall into two clear categories:
+
+- **Public Engineering Showcases (`*-showcase`)** — Production client and graduation source-code repositories (`Saudi-Shopify-App`, `Saudi-Delivery-*`, `Graduation-Project-2026`, and backends) are kept **Private** to protect client IP, NDA commitments, proprietary endpoints, and live commercial keys. Each dedicated `-showcase` repository documents the verified system architecture, engineering trade-offs, live App Store / Google Play builds, and real production screens.
+- **Public Open-Source Codebases** — Full, runnable Flutter repositories (`flutter-clean-bloc-blueprint`, `Mix-Cafe-App`, `movies_app`, `Notes_App`) where anyone can inspect, clone, test, and run the complete Dart source code.
+
+### Public Engineering Showcases *(Production &amp; Graduation Systems · Source Private)*
 
 <table>
   <thead>
     <tr>
       <th align="center">Project</th>
-      <th align="left">Status &amp; Scope</th>
+      <th align="left">Repository Type &amp; Status</th>
       <th align="left">Architecture &amp; Engineering Highlights</th>
       <th align="left">Links</th>
     </tr>
@@ -56,7 +61,7 @@ Commercial client repositories remain private under NDA; each public showcase be
         <br />
         <strong>West Story</strong>
       </td>
-      <td><strong>Live Production</strong> · Saudi E-Commerce</td>
+      <td><strong>Public Showcase</strong> · Source Private (NDA)<br /><sub>Live Production · Saudi E-Commerce</sub></td>
       <td>Bilingual <strong>AR/EN</strong> (RTL/LTR) Shopify Flutter app using <strong>GraphQL + REST</strong> sync, <strong>Moyasar / Apple Pay / STC Pay / Tabby / Tamara</strong> checkout, <strong>Socket.IO</strong> updates, <strong>Shorebird OTA</strong>, and <strong>Sentry</strong> telemetry.</td>
       <td><a href="https://github.com/Moatasem-Official/west-story-showcase">Showcase &amp; Screens</a> · <a href="https://apps.apple.com/app/west-story/id6835717040">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.weststory.app">Google Play</a></td>
     </tr>
@@ -66,7 +71,7 @@ Commercial client repositories remain private under NDA; each public showcase be
         <br />
         <strong>Aljar L-Aljar</strong>
       </td>
-      <td><strong>Live &amp; Ongoing</strong> · Saudi Food Delivery</td>
+      <td><strong>Public Showcase</strong> · Source Private (NDA)<br /><sub>Live &amp; Ongoing · Saudi Food Delivery</sub></td>
       <td>Multi-app Flutter ecosystem (<strong>Customer + Admin / Restaurant / Driver</strong>) with live <strong>Google Maps</strong> tracking, <strong>WebSockets</strong>, <strong>Paymob</strong> payments, in-app <strong>Wallet / Loyalty</strong>, and <strong>Shorebird OTA</strong>.</td>
       <td><a href="https://github.com/Moatasem-Official/aljar-delivery-showcase">Showcase &amp; Screens</a> · <a href="https://apps.apple.com/app/aljar-l-aljar/id6761579224">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar">Google Play</a></td>
     </tr>
@@ -76,19 +81,48 @@ Commercial client repositories remain private under NDA; each public showcase be
         <br />
         <strong>EduEye</strong>
       </td>
-      <td><strong>2026 B.Sc. Graduation Project</strong> · Smart School IoT</td>
-      <td><strong>30+ module</strong> multi-role Flutter ecosystem (Parent, Teacher, Admin) featuring <strong>NFC</strong> gate &amp; absence <strong>FCM</strong> alerts, an <strong>AI voice assistant</strong>, <strong>Stripe</strong> tuition payments, and <strong>Biometric</strong> auth.</td>
-      <td><a href="https://github.com/Moatasem-Official/edueye-smart-school">Showcase &amp; Screens</a></td>
+      <td><strong>Public Showcase</strong> · Source Private (IP)<br /><sub>2026 B.Sc. Graduation Project · Smart School IoT</sub></td>
+      <td><strong>30+ module</strong> multi-role Flutter ecosystem (Parent, Teacher, General) featuring <strong>NFC</strong> gate &amp; absence <strong>FCM</strong> alerts, an <strong>AI voice assistant</strong>, <strong>Stripe</strong> tuition payments, and <strong>Biometric</strong> auth.</td>
+      <td><a href="https://github.com/Moatasem-Official/edueye-smart-school-showcase">Showcase &amp; 38 Screens</a></td>
+    </tr>
+  </tbody>
+</table>
+
+### Public Open-Source Codebases *(Full Runnable Flutter Source Code)*
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Repository</th>
+      <th align="left">Type &amp; Verification</th>
+      <th align="left">Architecture &amp; Stack</th>
+      <th align="left">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint">Flutter Clean BLoC Blueprint</a></strong></td>
+      <td><strong>Open-Source</strong> · Full Code &amp; CI</td>
+      <td>Production-ready Feature-First <strong>Clean Architecture</strong> template with <strong>BLoC</strong>, <strong>GetIt</strong> DI, typed <strong>Dio</strong> error boundary, cache-aside repository, and unit/BLoC/widget tests.</td>
+      <td><a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint">Source Code</a> · <a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint/actions">GitHub Actions CI</a></td>
     </tr>
     <tr>
-      <td align="center" width="140">
-        <img src="./assets/logos/blueprint.png" width="42" height="42" alt="Flutter Clean BLoC Blueprint" />
-        <br />
-        <strong>Flutter Clean BLoC Blueprint</strong>
-      </td>
-      <td><strong>Open-Source</strong> · Architecture Template</td>
-      <td>Production-ready Feature-First <strong>Clean Architecture</strong> starter with <strong>BLoC</strong>, <strong>GetIt</strong> DI, typed <strong>Dio</strong> networking, <strong>Unit &amp; BLoC tests</strong>, and <strong>GitHub Actions</strong> CI.</td>
-      <td><a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint">Source Code &amp; CI</a></td>
+      <td><strong><a href="https://github.com/Moatasem-Official/Mix-Cafe-App">Mix Cafe App</a></strong></td>
+      <td><strong>Open-Source</strong> · Full Code</td>
+      <td>Dual-role <strong>Customer &amp; Admin</strong> café ordering Flutter app built with <strong>BLoC / HydratedBloc</strong>, <strong>Firebase Auth</strong>, <strong>Cloud Firestore</strong>, <strong>FCM</strong>, Google Sign-In, and bilingual AR/EN support.</td>
+      <td><a href="https://github.com/Moatasem-Official/Mix-Cafe-App">Source Code</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/Moatasem-Official/movies_app">Movify (Movies App)</a></strong></td>
+      <td><strong>Open-Source</strong> · Full Code &amp; CI</td>
+      <td>TMDB v3 discovery app engineered with Feature-First <strong>Clean Architecture</strong>, <strong>BLoC / Cubit</strong>, <strong>Dio + Retrofit</strong>, <strong>GetIt</strong>, <strong>Hive</strong> offline cache, and AR/EN RTL/LTR localization.</td>
+      <td><a href="https://github.com/Moatasem-Official/movies_app">Source Code</a> · <a href="https://github.com/Moatasem-Official/movies_app/actions">GitHub Actions CI</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/Moatasem-Official/Notes_App">Nota (Notes App)</a></strong></td>
+      <td><strong>Open-Source</strong> · Full Code</td>
+      <td>Offline-first dark-themed Flutter notes app powered by <strong>Hive</strong> local persistence, <strong>BLoC / Cubit</strong> state management, color-coded notes, and instant keyword search.</td>
+      <td><a href="https://github.com/Moatasem-Official/Notes_App">Source Code</a></td>
     </tr>
   </tbody>
 </table>

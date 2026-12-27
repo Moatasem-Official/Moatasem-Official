@@ -3,17 +3,33 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eng-moatasem-nagy/"><img src="https://img.shields.io/badge/LinkedIn-eng--moatasem--nagy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:moatasemnagy3@gmail.com"><img src="https://img.shields.io/badge/Email-moatasemnagy3%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  &nbsp;&nbsp;
-  <img src="./assets/logos/west-story.png" width="20" height="20" alt="West Story" />
-  <a href="https://apps.apple.com/app/west-story/id6835717040"><img src="https://img.shields.io/badge/West%20Story-App%20Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="West Story on App Store" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.weststory.app"><img src="https://img.shields.io/badge/West%20Story-Google%20Play-01875F?style=flat-square&logo=google-play&logoColor=white" alt="West Story on Google Play" /></a>
-  &nbsp;&nbsp;
-  <img src="./assets/logos/aljar-customer.png" width="20" height="20" alt="Aljar L-Aljar" />
-  <a href="https://apps.apple.com/app/aljar-l-aljar/id6761579224"><img src="https://img.shields.io/badge/Aljar%20L--Aljar-App%20Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="Aljar L-Aljar on App Store" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar"><img src="https://img.shields.io/badge/Aljar%20L--Aljar-Google%20Play-01875F?style=flat-square&logo=google-play&logoColor=white" alt="Aljar L-Aljar on Google Play" /></a>
+  <a href="https://www.linkedin.com/in/eng-moatasem-nagy/"><img src="https://img.shields.io/badge/LinkedIn-eng--moatasem--nagy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:moatasemnagy3@gmail.com"><img src="https://img.shields.io/badge/Email-moatasemnagy3%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint"><img src="https://img.shields.io/badge/Flutter_Blueprint-Open_Source-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Clean BLoC Blueprint" /></a>
 </p>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="390">
+      <img src="./assets/logos/west-story.png" width="44" height="44" alt="West Story" />
+      <br />
+      <strong>West Story</strong> · <sub><em>Saudi Luxury E-Commerce</em></sub>
+      <br /><br />
+      <a href="https://apps.apple.com/app/west-story/id6835717040"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="West Story on App Store" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.weststory.app"><img src="https://img.shields.io/badge/Google%20Play-01875F?style=for-the-badge&logo=google-play&logoColor=white" alt="West Story on Google Play" /></a>
+    </td>
+    <td align="center" width="390">
+      <img src="./assets/logos/aljar-customer.png" width="44" height="44" alt="Aljar L-Aljar" />
+      <br />
+      <strong>Aljar L-Aljar</strong> · <sub><em>Saudi Food Delivery</em></sub>
+      <br /><br />
+      <a href="https://apps.apple.com/app/aljar-l-aljar/id6761579224"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Aljar L-Aljar on App Store" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar"><img src="https://img.shields.io/badge/Google%20Play-01875F?style=for-the-badge&logo=google-play&logoColor=white" alt="Aljar L-Aljar on Google Play" /></a>
+    </td>
+  </tr>
+</table>
+</div>
 
 <!-- LIVE_STATS_START -->
 <p align="center">
@@ -37,12 +53,58 @@
 
 Commercial client repositories remain private under NDA; each public showcase below documents the live architecture and app screens alongside verified App Store and Google Play releases, while **Flutter Clean BLoC Blueprint** provides runnable, CI-tested open-source code.
 
-| Project | Status & Scope | Architecture & Engineering Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| <img src="./assets/logos/west-story.png" width="20" height="20" alt="West Story" /> **West Story** | **Live Production** · Saudi E-Commerce | Bilingual **AR/EN** (RTL/LTR) Shopify Flutter app using **GraphQL + REST** sync, **Moyasar / Apple Pay / STC Pay / Tabby / Tamara** checkout, **Socket.IO** updates, **Shorebird OTA**, and **Sentry** telemetry. | [Showcase & Screens](https://github.com/Moatasem-Official/west-story-showcase) · [App Store](https://apps.apple.com/app/west-story/id6835717040) · [Google Play](https://play.google.com/store/apps/details?id=com.weststory.app) |
-| <img src="./assets/logos/aljar-customer.png" width="20" height="20" alt="Aljar L-Aljar" /> **Aljar L-Aljar** | **Live & Ongoing** · Saudi Food Delivery | Multi-app Flutter ecosystem (**Customer + Admin / Restaurant / Driver**) with live **Google Maps** tracking, **WebSockets**, **Paymob** payments, in-app **Wallet / Loyalty**, and **Shorebird OTA**. | [Showcase & Screens](https://github.com/Moatasem-Official/aljar-delivery-showcase) · [App Store](https://apps.apple.com/app/aljar-l-aljar/id6761579224) · [Google Play](https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar) |
-| <img src="./assets/logos/edueye.png" width="20" height="20" alt="EduEye" /> **EduEye** | **2026 B.Sc. Graduation Project** · Smart School IoT | **30+ module** multi-role Flutter ecosystem (Parent, Teacher, Admin) featuring **NFC** gate & absence **FCM** alerts, an **AI voice assistant**, **Stripe** tuition payments, and **Biometric** auth. | [Showcase & Screens](https://github.com/Moatasem-Official/edueye-smart-school) |
-| **Flutter Clean BLoC Blueprint** | **Open-Source** · Architecture Template | Production-ready Feature-First **Clean Architecture** starter with **BLoC**, **GetIt** DI, typed **Dio** networking, **Unit & BLoC tests**, and **GitHub Actions** CI. | [Source Code & CI](https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint) |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Project</th>
+      <th align="left">Status &amp; Scope</th>
+      <th align="left">Architecture &amp; Engineering Highlights</th>
+      <th align="left">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" width="140">
+        <img src="./assets/logos/west-story.png" width="42" height="42" alt="West Story" />
+        <br />
+        <strong>West Story</strong>
+      </td>
+      <td><strong>Live Production</strong> · Saudi E-Commerce</td>
+      <td>Bilingual <strong>AR/EN</strong> (RTL/LTR) Shopify Flutter app using <strong>GraphQL + REST</strong> sync, <strong>Moyasar / Apple Pay / STC Pay / Tabby / Tamara</strong> checkout, <strong>Socket.IO</strong> updates, <strong>Shorebird OTA</strong>, and <strong>Sentry</strong> telemetry.</td>
+      <td><a href="https://github.com/Moatasem-Official/west-story-showcase">Showcase &amp; Screens</a> · <a href="https://apps.apple.com/app/west-story/id6835717040">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.weststory.app">Google Play</a></td>
+    </tr>
+    <tr>
+      <td align="center" width="140">
+        <img src="./assets/logos/aljar-customer.png" width="42" height="42" alt="Aljar L-Aljar" />
+        <br />
+        <strong>Aljar L-Aljar</strong>
+      </td>
+      <td><strong>Live &amp; Ongoing</strong> · Saudi Food Delivery</td>
+      <td>Multi-app Flutter ecosystem (<strong>Customer + Admin / Restaurant / Driver</strong>) with live <strong>Google Maps</strong> tracking, <strong>WebSockets</strong>, <strong>Paymob</strong> payments, in-app <strong>Wallet / Loyalty</strong>, and <strong>Shorebird OTA</strong>.</td>
+      <td><a href="https://github.com/Moatasem-Official/aljar-delivery-showcase">Showcase &amp; Screens</a> · <a href="https://apps.apple.com/app/aljar-l-aljar/id6761579224">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar">Google Play</a></td>
+    </tr>
+    <tr>
+      <td align="center" width="140">
+        <img src="./assets/logos/edueye.png" width="42" height="42" alt="EduEye" />
+        <br />
+        <strong>EduEye</strong>
+      </td>
+      <td><strong>2026 B.Sc. Graduation Project</strong> · Smart School IoT</td>
+      <td><strong>30+ module</strong> multi-role Flutter ecosystem (Parent, Teacher, Admin) featuring <strong>NFC</strong> gate &amp; absence <strong>FCM</strong> alerts, an <strong>AI voice assistant</strong>, <strong>Stripe</strong> tuition payments, and <strong>Biometric</strong> auth.</td>
+      <td><a href="https://github.com/Moatasem-Official/edueye-smart-school">Showcase &amp; Screens</a></td>
+    </tr>
+    <tr>
+      <td align="center" width="140">
+        <img src="./assets/logos/blueprint.png" width="42" height="42" alt="Flutter Clean BLoC Blueprint" />
+        <br />
+        <strong>Flutter Clean BLoC Blueprint</strong>
+      </td>
+      <td><strong>Open-Source</strong> · Architecture Template</td>
+      <td>Production-ready Feature-First <strong>Clean Architecture</strong> starter with <strong>BLoC</strong>, <strong>GetIt</strong> DI, typed <strong>Dio</strong> networking, <strong>Unit &amp; BLoC tests</strong>, and <strong>GitHub Actions</strong> CI.</td>
+      <td><a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint">Source Code &amp; CI</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <br />
 

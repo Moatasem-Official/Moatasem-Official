@@ -716,47 +716,217 @@ def render_shipped_impact(
 '''
 
 
-def update_readme_live_stats(
-    readme_path: Path,
-    contribs: int,
-    total_prs: int,
-    merged_prs: int,
-    pr_pct: int,
-    exact_prs: bool,
-    public_repos: int,
-    west_ver: str,
-    aljar_ver: str,
-    exp_short: str,
-    synced_date: str,
-) -> None:
-    if not readme_path.exists():
-        return
-    text = readme_path.read_text(encoding="utf-8")
-    pr_str = f"{total_prs}" if exact_prs else f"{total_prs}+"
-    block = (
-        "<!-- LIVE_STATS_START -->\n"
-        '<p align="center">\n'
-        f'  <sub>⚡ <strong>Live Sync ({synced_date}):</strong> '
-        f'<strong>{contribs:,}+</strong> Yearly Contributions · '
-        f'<strong>{pr_str} PRs</strong> ({merged_prs} Merged · {pr_pct}% Share) · '
-        f'<strong>{public_repos}</strong> Public Repos · '
-        f'<img src="./assets/logos/west-story.png" width="20" height="20" alt="West Story" /> <strong>West Story</strong> <code>v{west_ver}</code> · '
-        f'<img src="./assets/logos/aljar-customer.png" width="20" height="20" alt="Aljar L-Aljar" /> <strong>Aljar L-Aljar</strong> <code>v{aljar_ver}</code> · '
-        f'<strong>{exp_short}</strong> Experience</sub>\n'
-        "</p>\n"
-        "<!-- LIVE_STATS_END -->"
-    )
-    pattern = re.compile(r"<!-- LIVE_STATS_START -->.*?<!-- LIVE_STATS_END -->", re.DOTALL)
-    if pattern.search(text):
-        updated = pattern.sub(block, text, count=1)
-        if updated != text:
-            readme_path.write_text(updated, encoding="utf-8", newline="\n")
+def render_west_story_card(west_ver: str) -> str:
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 124" width="386" height="124" role="img" aria-label="West Story — Luxury Saudi E-Commerce">
+  <defs>
+    <clipPath id="ws-clip">
+      <rect x="2" y="2" width="382" height="120" rx="16"/>
+    </clipPath>
+    <linearGradient id="ws-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D111C"/>
+      <stop offset="55%" stop-color="#140D1B"/>
+      <stop offset="100%" stop-color="#1B0A1A"/>
+    </linearGradient>
+    <radialGradient id="ws-spot" cx="22%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#C6005E" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0D111C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ws-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#C6005E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.80"/>
+    </linearGradient>
+    <linearGradient id="ws-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ws-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .ws-sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }}
+    .ws-mono {{ font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }}
+  </style>
+
+  <rect x="2" y="2" width="382" height="120" rx="16" fill="url(#ws-bg)"/>
+  <g clip-path="url(#ws-clip)">
+    <rect x="2" y="2" width="382" height="120" fill="url(#ws-spot)">
+      <animate attributeName="opacity" values="0.78;1;0.78" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-120" y="2" width="130" height="2.2" fill="url(#ws-sweep)">
+      <animate attributeName="x" values="-130;400" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="2" y="2" width="382" height="120" rx="16" fill="none" stroke="#30363D" stroke-width="1"/>
+  <rect x="2" y="2" width="382" height="120" rx="16" fill="none" stroke="url(#ws-rim)" stroke-width="1.3">
+    <animate attributeName="stroke-opacity" values="0.50;0.95;0.50" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- West Story Squircle Emblem (#C6005E) -->
+  <g transform="translate(16, 16)">
+    <rect x="0" y="0" width="48" height="48" rx="13" fill="#C6005E" stroke="#F472B6" stroke-opacity="0.45" stroke-width="1"/>
+    <!-- Butterfly antennae -->
+    <path d="M 17.5 14.8 Q 21.2 14.5 24 18.2 Q 26.8 14.5 30.5 14.8" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Butterfly crossing infinity wings -->
+    <path d="M 24 23.8 C 20.5 18.8 14.2 17.2 10.6 18.2 C 9.2 18.6 9.8 22.8 12.6 25.0 C 11.4 28.0 13.0 32.8 16.5 33.4 C 19.6 33.9 22.2 30.4 24 27.2 C 25.8 30.4 28.4 33.9 31.5 33.4 C 35.0 32.8 36.6 28.0 35.4 25.0 C 38.2 22.8 38.8 18.6 37.4 18.2 C 33.8 17.2 27.5 18.8 24 23.8 Z" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Live Version Pill -->
+  <text x="76" y="36" class="ws-sans" font-size="18.5" font-weight="800" letter-spacing="-0.3" fill="#F8FAFC">West Story</text>
+  <g>
+    <rect x="260" y="18" width="110" height="22" rx="11" fill="#0D1526" stroke="#22C55E" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="274" cy="29" r="3" fill="none" stroke="#22C55E" stroke-width="1.2">
+      <animate attributeName="r" values="3;7;7" dur="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0;0" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="274" cy="29" r="2.7" fill="#22C55E" filter="url(#ws-glow)"/>
+    <text x="284" y="32.6" class="ws-mono" font-size="10" font-weight="700" fill="#4ADE80">LIVE v{west_ver}</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="76" y="57" class="ws-sans" font-size="12.5" font-weight="500" fill="#FBCFE8">Luxury Saudi E-Commerce</text>
+
+  <!-- Bottom Tech Pills (>=12px clearance inside card) -->
+  <g class="ws-mono" font-size="10" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+    <rect x="16" y="79" width="54" height="25" rx="7.5" fill="#0D1526" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <text x="43" y="95">BLoC</text>
+
+    <rect x="76" y="79" width="76" height="25" rx="7.5" fill="#0D1526" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <text x="114" y="95">GraphQL</text>
+
+    <rect x="158" y="79" width="76" height="25" rx="7.5" fill="#0D1526" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <text x="196" y="95">Moyasar</text>
+
+    <rect x="240" y="79" width="58" height="25" rx="7.5" fill="#0D1526" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <text x="269" y="95">BNPL</text>
+
+    <rect x="304" y="79" width="52" height="25" rx="7.5" fill="#0D1526" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <text x="330" y="95">OTA</text>
+  </g>
+</svg>
+'''
+
+
+def render_aljar_card(aljar_ver: str) -> str:
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 124" width="386" height="124" role="img" aria-label="Aljar L-Aljar — Saudi Multi-App Food Delivery">
+  <defs>
+    <clipPath id="aj-clip">
+      <rect x="2" y="2" width="382" height="120" rx="16"/>
+    </clipPath>
+    <linearGradient id="aj-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C141A"/>
+      <stop offset="55%" stop-color="#0E1A18"/>
+      <stop offset="100%" stop-color="#131914"/>
+    </linearGradient>
+    <radialGradient id="aj-spot" cx="22%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#14B8A6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0C141A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aj-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#14B8A6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="aj-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="aj-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .aj-sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }}
+    .aj-mono {{ font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }}
+  </style>
+
+  <rect x="2" y="2" width="382" height="120" rx="16" fill="url(#aj-bg)"/>
+  <g clip-path="url(#aj-clip)">
+    <rect x="2" y="2" width="382" height="120" fill="url(#aj-spot)">
+      <animate attributeName="opacity" values="0.78;1;0.78" dur="5.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-120" y="2" width="130" height="2.2" fill="url(#aj-sweep)">
+      <animate attributeName="x" values="-130;400" dur="5.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="2" y="2" width="382" height="120" rx="16" fill="none" stroke="#30363D" stroke-width="1"/>
+  <rect x="2" y="2" width="382" height="120" rx="16" fill="none" stroke="url(#aj-rim)" stroke-width="1.3">
+    <animate attributeName="stroke-opacity" values="0.50;0.95;0.50" dur="4.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Aljar White Squircle Emblem (#FFFFFF) with Twin Houses + Heart -->
+  <g transform="translate(16, 16)">
+    <rect x="0" y="0" width="48" height="48" rx="13" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Left warm orange house -->
+    <path d="M 7.5 18.5 L 14.5 11.8 L 21.5 18.5" fill="none" stroke="#DF782C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="9.5" y="12.2" width="2.2" height="4.0" fill="#DF782C"/>
+    <path d="M 10.5 18.5 V 29.5 H 18.2" fill="none" stroke="#DF782C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="12.6" y="19.8" width="3.8" height="4.0" rx="0.8" fill="#DF782C"/>
+    <!-- Right olive-teal house -->
+    <path d="M 26.5 18.5 L 33.5 11.8 L 40.5 18.5" fill="none" stroke="#7FA64B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="36.3" y="12.2" width="2.2" height="4.0" fill="#7FA64B"/>
+    <path d="M 37.5 18.5 V 29.5 H 29.8" fill="none" stroke="#7FA64B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="31.6" y="19.8" width="3.8" height="4.0" rx="0.8" fill="#7FA64B"/>
+    <!-- Twin neighbor bridge & heart -->
+    <circle cx="20.4" cy="23.0" r="1.7" fill="#DF782C"/>
+    <circle cx="27.6" cy="23.0" r="1.7" fill="#7FA64B"/>
+    <path d="M 24 29.2 C 21.7 27.6 20.8 25.9 21.9 24.8 C 22.7 24.0 23.6 24.5 24 25.2 C 24.4 24.5 25.3 24.0 26.1 24.8 C 27.2 25.9 26.3 27.6 24 29.2 Z" fill="#EA580C"/>
+    <!-- Bottom accent bar -->
+    <path d="M 10 35.5 H 22.5" stroke="#DF782C" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 25.5 35.5 H 38" stroke="#7FA64B" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Live Version Pill -->
+  <text x="76" y="36" class="aj-sans" font-size="18.5" font-weight="800" letter-spacing="-0.3" fill="#F8FAFC">Aljar L-Aljar</text>
+  <g>
+    <rect x="252" y="18" width="118" height="22" rx="11" fill="#0D1526" stroke="#22C55E" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="266" cy="29" r="3" fill="none" stroke="#22C55E" stroke-width="1.2">
+      <animate attributeName="r" values="3;7;7" dur="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0;0" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="266" cy="29" r="2.7" fill="#22C55E" filter="url(#aj-glow)"/>
+    <text x="276" y="32.6" class="aj-mono" font-size="10" font-weight="700" fill="#4ADE80">LIVE v{aljar_ver}</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="76" y="57" class="aj-sans" font-size="12.5" font-weight="500" fill="#A7F3D0">Saudi Multi-App Food Delivery</text>
+
+  <!-- Bottom Tech Pills (>=12px clearance inside card) -->
+  <g class="aj-mono" font-size="10" font-weight="600" fill="#E2E8F0" text-anchor="middle">
+    <rect x="16" y="79" width="146" height="25" rx="7.5" fill="#0D1526" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <text x="89" y="95">Customer &amp; Partner</text>
+
+    <rect x="170" y="79" width="82" height="25" rx="7.5" fill="#0D1526" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <text x="211" y="95">Maps WS</text>
+
+    <rect x="260" y="79" width="78" height="25" rx="7.5" fill="#0D1526" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+    <text x="299" y="95">Paymob</text>
+  </g>
+</svg>
+'''
 
 
 def main() -> None:
     repo_root = Path(__file__).resolve().parents[2]
     assets_dir = repo_root / "assets"
+    cards_dir = assets_dir / "cards"
     assets_dir.mkdir(parents=True, exist_ok=True)
+    cards_dir.mkdir(parents=True, exist_ok=True)
 
     today = dt.datetime.now(dt.timezone.utc).date()
     synced_date = today.strftime("%Y-%m-%d")
@@ -792,27 +962,17 @@ def main() -> None:
         aljar_ver=aljar_ver,
         exp_short=exp_short,
     )
+    west_card_svg = render_west_story_card(west_ver)
+    aljar_card_svg = render_aljar_card(aljar_ver)
 
-    for fname, content in [
-        ("hero-banner.svg", hero_svg),
-        ("shipped-impact.svg", impact_svg),
+    for out_path, content in [
+        (assets_dir / "hero-banner.svg", hero_svg),
+        (assets_dir / "shipped-impact.svg", impact_svg),
+        (cards_dir / "west-story-card.svg", west_card_svg),
+        (cards_dir / "aljar-card.svg", aljar_card_svg),
     ]:
         ET.fromstring(content)
-        (assets_dir / fname).write_text(content, encoding="utf-8", newline="\n")
-
-    update_readme_live_stats(
-        readme_path=repo_root / "README.md",
-        contribs=contribs,
-        total_prs=total_prs,
-        merged_prs=merged_prs,
-        pr_pct=pr_pct,
-        exact_prs=exact_prs,
-        public_repos=public_repos,
-        west_ver=west_ver,
-        aljar_ver=aljar_ver,
-        exp_short=exp_short,
-        synced_date=synced_date,
-    )
+        out_path.write_text(content, encoding="utf-8", newline="\n")
 
     print(
         f"Updated SVGs: contribs={contribs}, prs={total_prs} (merged={merged_prs}, share={pr_pct}%, exact={exact_prs}), "

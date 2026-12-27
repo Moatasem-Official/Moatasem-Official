@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/hero-banner.svg assets/shipped-impact.svg README.md
+          git add assets/hero-banner.svg assets/shipped-impact.svg assets/cards/west-story-card.svg assets/cards/aljar-card.svg
           if ! git diff --cached --quiet; then
             git commit -m "Update live profile metrics SVGs & README [skip ci]"
             git push

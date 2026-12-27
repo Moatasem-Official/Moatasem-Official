@@ -3,39 +3,16 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eng-moatasem-nagy/"><img src="https://img.shields.io/badge/LinkedIn-eng--moatasem--nagy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:moatasemnagy3@gmail.com"><img src="https://img.shields.io/badge/Email-moatasemnagy3%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint"><img src="https://img.shields.io/badge/Flutter_Blueprint-Open_Source-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Clean BLoC Blueprint" /></a>
+  <a href="https://www.linkedin.com/in/eng-moatasem-nagy/"><img src="./assets/badges/linkedin.svg" height="36" alt="LinkedIn: eng-moatasem-nagy" /></a>
+  &nbsp;
+  <a href="mailto:moatasemnagy3@gmail.com"><img src="./assets/badges/email.svg" height="36" alt="Email: moatasemnagy3@gmail.com" /></a>
+  &nbsp;
+  <a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint"><img src="./assets/badges/blueprint.svg" height="36" alt="Flutter Clean BLoC Blueprint" /></a>
 </p>
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="390">
-      <img src="./assets/logos/west-story.png" width="44" height="44" alt="West Story" />
-      <br />
-      <strong>West Story</strong> · <sub><em>Saudi Luxury E-Commerce</em></sub>
-      <br /><br />
-      <a href="https://apps.apple.com/app/west-story/id6835717040"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="West Story on App Store" /></a>
-      <a href="https://play.google.com/store/apps/details?id=com.weststory.app"><img src="https://img.shields.io/badge/Google%20Play-01875F?style=for-the-badge&logo=google-play&logoColor=white" alt="West Story on Google Play" /></a>
-    </td>
-    <td align="center" width="390">
-      <img src="./assets/logos/aljar-customer.png" width="44" height="44" alt="Aljar L-Aljar" />
-      <br />
-      <strong>Aljar L-Aljar</strong> · <sub><em>Saudi Food Delivery</em></sub>
-      <br /><br />
-      <a href="https://apps.apple.com/app/aljar-l-aljar/id6761579224"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Aljar L-Aljar on App Store" /></a>
-      <a href="https://play.google.com/store/apps/details?id=com.saudidelivery.aljarleljar"><img src="https://img.shields.io/badge/Google%20Play-01875F?style=for-the-badge&logo=google-play&logoColor=white" alt="Aljar L-Aljar on Google Play" /></a>
-    </td>
-  </tr>
-</table>
-</div>
-
-<!-- LIVE_STATS_START -->
 <p align="center">
   <sub>⚡ <strong>Live Sync (2026-12-27):</strong> <strong>2,535+</strong> Yearly Contributions · <strong>99+ PRs</strong> (97 Merged · 2% Share) · <strong>8</strong> Public Repos · <img src="./assets/logos/west-story.png" width="20" height="20" alt="West Story" /> <strong>West Story</strong> <code>v1.0.2</code> · <img src="./assets/logos/aljar-customer.png" width="20" height="20" alt="Aljar L-Aljar" /> <strong>Aljar L-Aljar</strong> <code>v1.9.22</code> · <strong>2+ Years</strong> Experience</sub>
 </p>
-<!-- LIVE_STATS_END -->
 
 <br />
 

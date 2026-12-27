@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 36" width="256" height="36" role="img" aria-label="Flutter Clean BLoC Blueprint">
+  <defs>
+    <linearGradient id="bg-bp" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131E33"/>
+      <stop offset="100%" stop-color="#0D1526"/>
+    </linearGradient>
+    <linearGradient id="rim-bp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="254" height="34" rx="17" fill="url(#bg-bp)"/>
+  <rect x="1" y="1" width="254" height="34" rx="17" fill="none" stroke="url(#rim-bp)" stroke-width="1.2"/>
+  <g transform="translate(16, 9.5)">
+    <polygon points="9,0 1,8 3.6,10.6 14.2,0" fill="#54C5F8"/>
+    <polygon points="9,7.4 4.8,11.6 7.4,14.2 14.2,7.4" fill="#29B6F6"/>
+    <polygon points="7.4,14.2 10.2,17 15.4,17 11.4,13" fill="#0277BD"/>
+    <polygon points="7.4,14.2 9.4,12.2 11.4,14.2 9.4,16.2" fill="#01579B"/>
+  </g>
+  <text x="41" y="22.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="0.1" fill="#F1F5F9">Flutter Clean BLoC Blueprint</text>
+</svg>

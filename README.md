@@ -7,6 +7,8 @@
   &nbsp;
   <a href="mailto:moatasemnagy3@gmail.com"><img src="./assets/badges/email.svg" height="36" alt="Email: moatasemnagy3@gmail.com" /></a>
   &nbsp;
+  <a href="https://github.com/Moatasem-Official/Moatasem-Official/blob/main/assets/cv/Moatasem_Nagy_Mobile_Software_Engineer_CV.pdf"><img src="./assets/badges/cv-pdf.svg" height="36" alt="Download CV (PDF)" /></a>
+  &nbsp;
   <a href="https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint"><img src="./assets/badges/blueprint.svg" height="36" alt="Flutter Clean BLoC Blueprint" /></a>
 </p>
 
@@ -166,5 +168,5 @@ To balance commercial confidentiality with engineering transparency, my public G
 <br />
 
 <p align="center">
-  <sub>Freelance Mobile Engineer · Saudi Arabia &amp; Egypt · Location: Egypt · Open to On-Site, Hybrid &amp; Remote · <a href="mailto:moatasemnagy3@gmail.com">moatasemnagy3@gmail.com</a> · <a href="https://www.linkedin.com/in/eng-moatasem-nagy/">LinkedIn</a></sub>
+  <sub>Freelance Mobile Engineer · Saudi Arabia &amp; Egypt · Location: Egypt · Open to On-Site, Hybrid &amp; Remote · <a href="mailto:moatasemnagy3@gmail.com">moatasemnagy3@gmail.com</a> · <a href="https://www.linkedin.com/in/eng-moatasem-nagy/">LinkedIn</a> · <a href="https://github.com/Moatasem-Official/Moatasem-Official/blob/main/assets/cv/Moatasem_Nagy_Mobile_Software_Engineer_CV.pdf">Resume / CV (PDF)</a></sub>
 </p>
